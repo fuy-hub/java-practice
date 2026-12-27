@@ -10,6 +10,7 @@
 | `04-polymorphism` | 繼承與多型 | 比較父類別變數指向子類別物件時，屬性和方法的結果 |
 | `05-interface` | 介面與抽象類別 | 介面繼承、default 方法和多重實作 |
 | `06-robot` | 綜合練習 | 用介面和抽象類別設計機器人的啟動、移動和電量 |
+| `07-mini-games` | 小遊戲 | 猜數字、幾A幾B、剪刀石頭布，三個遊戲繼承同一個抽象類別 |
 
 ## 執行方式
 
@@ -20,3 +21,13 @@ cd 06-robot
 javac -encoding UTF-8 RobotDemo.java
 java RobotDemo
 ```
+
+小遊戲從 `MainMenu` 開始：
+
+```
+cd 07-mini-games
+javac -encoding UTF-8 *.java
+java MainMenu
+```
+
+`07-mini-games` 開發過程使用生成式 AI 輔助。
